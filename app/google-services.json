@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "154071407780",
+    "project_id": "pet-care-booking-application",
+    "storage_bucket": "pet-care-booking-application.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:154071407780:android:ba87bca282fe3e3e4a5a31",
+        "android_client_info": {
+          "package_name": "com.petcarebooking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDL5v6onKSlswz91o_tLcdxS5LDHY0Sr-E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
